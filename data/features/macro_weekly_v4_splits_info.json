@@ -1,0 +1,12 @@
+{
+  "index_name": null,
+  "n_total": 826,
+  "train_end_pos": 578,
+  "val_end_pos": 702,
+  "train_start_date": "2007-07-20 00:00:00",
+  "train_end_date": "2018-10-19 00:00:00",
+  "val_start_date": "2018-10-26 00:00:00",
+  "val_end_date": "2023-06-09 00:00:00",
+  "test_start_date": "2023-06-16 00:00:00",
+  "test_end_date": "2025-12-05 00:00:00"
+}

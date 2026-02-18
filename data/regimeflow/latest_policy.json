@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-01-23",
+  "source": "RegimeFlow v6 overlay+hysteresis (prod/fullfit)",
+  "risk_regime": "Risk ON",
+  "target_exposure": 1.0,
+  "proba_stress": 0.00423728813559322,
+  "policy": {
+    "trade_enabled": true,
+    "min_score_multiplier": 0.95,
+    "roi_min_multiplier": 0.95,
+    "max_leverage": 5,
+    "cooldown_minutes": 0
+  }
+}

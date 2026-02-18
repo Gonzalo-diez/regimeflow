@@ -1,0 +1,2 @@
+date,market_proba,market_thr,market_flag,market_confirmed,overlay_regime,overlay_exposure,macro_risk_score,macro_regime,trigger_resume,macro_active_signals,sig_fci_tight,sig_hy_stress,sig_vix_stress,sig_liquidity_drain
+2025-12-05,0.10053025353637439,0.67,False,False,Risk ON,1.0,0.0,Low,False,0,0,0,0,0
